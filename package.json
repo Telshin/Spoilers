@@ -28,6 +28,7 @@
 	},
 	"overrides": {
 		"@typescript-eslint/eslint-plugin": "^8.79.0",
-		"@typescript-eslint/parser": "^8.79.0"
+		"@typescript-eslint/parser": "^8.79.0",
+		"htmlparser2": "^12.0.0"
 	}
 }
